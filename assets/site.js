@@ -87,7 +87,7 @@ function confetti() {
 const tw = $("#termWrap"), tb = $("#termBody"), ti = $("#termIn"); let hist = [], hi = 0;
 function out(t, cls) { const s = document.createElement("span"); if (cls) s.className = cls; s.textContent = t + "\n"; tb.appendChild(s); tb.scrollTop = tb.scrollHeight; }
 const cmds = {
-  help: () => "commands: whoami, about, roles, experience, skills, resume, contact, theme, ls, date, clear, exit\n(there may be a hidden one or two)",
+  help: () => "commands: whoami, about, roles, experience, projects, skills, resume, contact, theme, ls, date, clear, exit\n(there may be a hidden one or two)",
   whoami: () => "guest. but you're talking to Yushu Wang: software + AI engineer, Toronto.",
   about: () => "UofT Industrial Engineering 2T6 + PEY (AI + Business minors).\nI ship mobile apps, serverless backends and AI systems that real people use.",
   experience: () => "Casa (Home Technologies Inc.)  Lead Full Stack Engineer  Jun 2026 - Dec 2026\nElement Fleet Management      Engineering Analyst, PEY  May 2025 - May 2026",
@@ -101,11 +101,11 @@ const cmds = {
   process: () => { location.href = "process.html"; return "opening process.html"; },
   consulting: () => { location.href = "consulting.html"; return "opening consulting.html"; },
   home: () => { location.href = "index.html"; return "going home"; },
-  projects: () => "no side projects listed right now. try: experience",
+  projects: () => { closeTerm(); location.href = "index.html#projects"; return ""; },
   resume: () => { open("resume-swe.pdf", "_blank"); return "opening resume-swe.pdf (resume-ai.pdf is next to it)"; },
   contact: () => "email:    yushu.wang@mail.utoronto.ca\nlinkedin: linkedin.com/in/stevenyushuwang\ngithub:   github.com/Xizerx",
   theme: () => { setTheme(root.dataset.theme === "light" ? "dark" : "light"); window.renderTok && renderTok(); return "theme: " + root.dataset.theme; },
-  ls: () => "about.txt  roles/  experience/  skills.json  resume-swe.pdf  resume-ai.pdf  secrets/",
+  ls: () => "about.txt  roles/  experience/  projects/  skills.json  resume-swe.pdf  resume-ai.pdf  secrets/",
   "cat about.txt": () => cmds.about(),
   "ls secrets": () => "permission denied. nice try.",
   "cd secrets": () => "permission denied. nice try.",

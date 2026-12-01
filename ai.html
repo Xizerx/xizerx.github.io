@@ -25,6 +25,7 @@
     <div class="nav-links">
       <a href="index.html#roles">Roles</a>
       <a href="index.html#experience">Experience</a>
+      <a href="index.html#projects">Projects</a>
       <a href="index.html#education">Education</a>
       <a href="#contact">Contact</a>
       <button class="icon-btn" id="termBtn" title="Open terminal (`)" aria-label="Open terminal">&gt;_</button>
@@ -107,6 +108,25 @@
         
         <ul><li>Mapped the two call workflows end to end, including routing, data capture, system integration and hand-off to a human.</li><li>Compared enterprise vendors on capability, maturity, implementation fit, risk and return.</li><li>Modelled a six-month pilot of about $87,000 and found it breaks even at roughly 9% automation for accident intake and 17% for customer care, under the documented assumptions.</li><li>Produced the decision materials for leadership, procurement, IT architecture and information security.</li></ul>
         <div class="tags"><span class="tag">Vendor evaluation</span><span class="tag">Financial modelling</span><span class="tag">Process mapping</span><span class="tag">AI strategy</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <div class="reveal">
+      <div class="kicker">Projects</div>
+      <h2>Related projects</h2>
+    </div>
+    <div class="projects">
+      <article class="job project reveal wide" id="doorstep">
+        <div class="phead"><div><div class="ctx">Open-source project · Python · Claude API</div>
+        <h3>doorstep: a conversational home-search agent</h3></div></div>
+        <p class="sum">A chat assistant for home search that answers from tools, not memory: it searches listings, explains value estimates, describes a neighbourhood's market and books tours, but never sends anything until the person approves.</p>
+        
+        <ul><li>A small, readable agent harness on the Claude Messages API, written from scratch so every decision is visible.</li><li>Skills are folders of playbook plus tools; a playbook loads only when the agent first uses that skill, keeping the prompt small and the cache warm.</li><li>Actions with side effects stop at a confirmation gate in the harness, so the model cannot talk its way past it.</li><li>A grounding check confirms every listing id and price in an answer came from a tool result.</li><li>Scored 21 of 21 checks across 9 scripted conversations against live Claude, judged partly by a second model; 27 offline tests run in CI on every push.</li><li>Built as the open core of a home-search assistant for Casa; runs on an invented sample city, with no Casa code or data.</li></ul>
+        <div class="tags"><span class="tag">Python</span><span class="tag">Claude API</span><span class="tag">Agents</span><span class="tag">Tool use</span><span class="tag">LLM evaluation</span><span class="tag">pytest</span><span class="tag">GitHub Actions</span></div><div class="plinks"><a href="https://github.com/Xizerx/doorstep" target="_blank" rel="noopener">Code ↗</a></div>
       </article>
     </div>
   </div>

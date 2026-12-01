@@ -107,6 +107,7 @@ section.tight h2 { margin-bottom: 22px; }
 .b { scroll-margin-top: 80px; }
 .project { scroll-margin-top: 84px; }
 .b-pj { grid-column: span 6; }
+.b-pj.wide { grid-column: span 12; }
 .b-skills { grid-column: span 8; }
 .b-edu { grid-column: span 12; }
 .b-edu h2 { margin-bottom: 14px; }
