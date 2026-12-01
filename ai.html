@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en" data-logo="cube" data-bg="grid" data-design="clean">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yushu Wang · AI Engineering</title>
+<meta name="description" content="Yushu Wang's ai engineering experience: LLM features, agent systems and the rules that keep them trustworthy.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Yushu Wang · AI Engineering">
+<meta property="og:description" content="Yushu Wang's ai engineering experience: LLM features, agent systems and the rules that keep them trustworthy.">
+<meta name="twitter:card" content="summary">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="icon" type="image/svg+xml" href="assets/logos/cube.svg">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/designs.css">
+<script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t;else if(matchMedia("(prefers-color-scheme: light)").matches)document.documentElement.dataset.theme="light"}catch(e){}</script>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="logo" href="index.html" aria-label="Yushu Wang, home"><i class="lg lg-cube"><svg class="lsvg" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 5L40.5 14.5L24 24L7.5 14.5Z" fill="var(--accent)" stroke="var(--accent)" stroke-width="3.4"/><path d="M24 5L40.5 14.5V33.5L24 43L7.5 33.5V14.5Z" stroke="currentColor" stroke-width="3.4"/><path d="M7.5 14.5L24 24L40.5 14.5M24 24V43" stroke="currentColor" stroke-width="3.4"/></svg><em>Yushu Wang</em><i class="cr">/ ai</i></i></a>
+    <div class="nav-links">
+      <a href="index.html#roles">Roles</a>
+      <a href="index.html#experience">Experience</a>
+      <a href="index.html#education">Education</a>
+      <a href="#contact">Contact</a>
+      <button class="icon-btn" id="termBtn" title="Open terminal (`)" aria-label="Open terminal">&gt;_</button>
+      <button class="icon-btn" id="themeBtn" title="Toggle theme" aria-label="Toggle theme">◐</button>
+    </div>
+  </div>
+</nav>
+
+<header class="hero role-hero" id="top">
+  <div class="bgfx" aria-hidden="true"><div class="fx-grid"></div><div class="fx-dots"></div><div class="fx-shapes"><i class="s1"></i><i class="s2"></i><i class="s3"></i><i class="s4"></i><i class="s5"></i><i class="s6"></i></div><div class="fx-marquee"><span>Software ✦ AI ✦ Mobile ✦ Cloud ✦ Software ✦ AI ✦ Mobile ✦ Cloud ✦ Software ✦ AI ✦ Mobile ✦ Cloud ✦ Software ✦ AI ✦ Mobile ✦ Cloud ✦ </span><span>Agents ✦ LLMs ✦ Data ✦ Ships ✦ Agents ✦ LLMs ✦ Data ✦ Ships ✦ Agents ✦ LLMs ✦ Data ✦ Ships ✦ Agents ✦ LLMs ✦ Data ✦ Ships ✦ </span><span>Software ✦ AI ✦ Mobile ✦ Cloud ✦ Software ✦ AI ✦ Mobile ✦ Cloud ✦ Software ✦ AI ✦ Mobile ✦ Cloud ✦ Software ✦ AI ✦ Mobile ✦ Cloud ✦ </span></div></div>
+  <div class="wrap">
+    <div class="rolebar"><a href="software.html" title="Software Engineering">Software</a><a href="ai.html" title="AI Engineering" aria-current="page">AI</a><a href="cloud.html" title="Cloud Engineering">Cloud</a><a href="data.html" title="Data Science &amp; Analytics">Data</a><a href="process.html" title="Process Engineering">Process</a><a href="consulting.html" title="Consulting &amp; Operations">Consulting</a></div>
+    <div class="eyebrow">// Role 02 of 06</div>
+    <h1>AI Engineering</h1>
+    <p class="lede">I work on AI systems that make real decisions. At Element I helped design, build, test and audit DigiAdvisor, a multi-agent AI decisioning engine that recommends what to do with fleet repair orders. At Casa I ship LLM features to consumers and co-developed a home-value model.</p>
+    <div class="ctas">
+      <a class="btn primary" href="resume-ai.pdf" target="_blank" rel="noopener">Résumé (PDF) ↗</a>
+      <a class="btn" href="mailto:yushu.wang@mail.utoronto.ca">Email me</a>
+      <a class="btn" href="index.html">← Home</a>
+    </div>
+  </div>
+</header>
+
+<section id="work">
+  <div class="wrap">
+    <div class="jobs">
+      <article class="job reveal">
+        <div class="job-head"><h3 class="with-logo"><img class="org-logo pad" src="assets/element-icon.png" alt="Element Fleet Management logo" width="44" height="44" loading="lazy">DigiAdvisor: AI decisioning engine for fleet repair orders</h3><span class="when">Element Fleet Management</span></div>
+        <div class="role">Design · code · testing · deployment</div>
+        <p class="sum">DigiAdvisor is Element's AI decisioning engine for fleet maintenance, announced publicly and discussed on the company's earnings calls. It is a multi-agent, human-in-the-loop platform that recommends approve, negotiate, reject or review for every line of a repair order, checking warranty, pricing, client policy, diagnostics and repair history.</p>
+        
+        <ul><li>Helped define the first release as human-in-the-loop: per-line recommendations with structured explanations, confidence and agent override, while the existing system kept final approval authority.</li><li>Contributed to the codebase itself: wrote application code and unit tests, and helped take changes through deployment.</li><li>Audited the full decision path, from intake and routing through independent checker agents, supervisor aggregation and deterministic overrides, and found failure modes that pushed whole repair orders into manual review or rejection because of a single line.</li><li>Wrote the precedence rules that corrected the design: decide each eligible line on its own, reserve review for missing mandatory evidence, and never overwrite valid reasoning with an unrelated exception.</li><li>Reviewed how confidence scores were assigned, separated evidence completeness from predictive accuracy, and specified calibration against real agent agree and disagree decisions before any confidence-triggered automation.</li><li>Turned findings into issue reports, decision-path diagrams, acceptance criteria and implementation guidance for the external engineering team, and supported testing across three phases.</li></ul>
+        <div class="tags"><span class="tag">Multi-agent systems</span><span class="tag">Human-in-the-loop</span><span class="tag">AWS Bedrock</span><span class="tag">Python</span><span class="tag">SQL</span><span class="tag">Unit testing</span><span class="tag">Deployment</span><span class="tag">UAT</span></div><div class="plinks"><a href="https://www.elementfleet.com/about/news/element-advances-intelligent-mobility-with-digiadvisor-a-new-ai-powered-decisioning-tool?es_id=0d26f662a8" target="_blank" rel="noopener">Element's announcement ↗</a></div>
+      </article>
+      <article class="job reveal">
+        <div class="job-head"><h3 class="with-logo"><img class="org-logo" src="assets/casa-icon.png" alt="Casa app icon" width="44" height="44" loading="lazy">Casa Quote: home-value model</h3><span class="when">Casa</span></div>
+        <div class="role">Co-developed with one other engineer</div>
+        <p class="sum">The machine-learning system behind the price estimate shown on every home in the app. Designed and built together with the other engineer on the team in joint working sessions.</p>
+        <div class="pD"><div class="bar"><i style="background:#ff5f57"></i><i style="background:#febc2e"></i><i style="background:#28c840"></i><span>casa-quote · pipeline</span></div><pre><span class="p">❯</span> <b>run pipeline</b>
+<span class="dim">[1/8]</span> <b>ingest  </b>  listings, sales, schools, parks, economic series   <span class="ok">✓</span>
+<span class="dim">[2/8]</span> <b>clean   </b>  scheduled cleaning, snapshot of active listings    <span class="ok">✓</span>
+<span class="dim">[3/8]</span> <b>features</b>  nearest-neighbour comparables, prior sales         <span class="ok">✓</span>
+<span class="dim">[4/8]</span> <b>train   </b>  CatBoost · XGBoost · NGBoost, tuned with Optuna    <span class="ok">✓</span>
+<span class="dim">[5/8]</span> <b>evaluate</b>  cross-validated metrics, report saved to S3        <span class="ok">✓</span>
+<span class="dim">[6/8]</span> <b>promote </b>  <span class="hl">manual gate: training alone never goes live       </span> <span class="hl">⏸</span>
+<span class="dim">[7/8]</span> <b>predict </b>  daily batch: estimate, range, comparable homes     <span class="ok">✓</span>
+<span class="dim">[8/8]</span> <b>serve   </b>  app API reads results from PostgreSQL              <span class="ok">✓</span>
+<span class="dim">every stage runs as a container task on ECS Fargate</span></pre></div>
+        <ul><li>Ships as a two-stage CatBoost pipeline that routes luxury and standard homes to separately tuned models, trained on more than 75,000 MLS sales.</li><li>Compared gradient-boosted models (CatBoost, XGBoost, NGBoost) behind one interface, tuned with Optuna hyperparameter search and judged on cross-validated evaluation reports.</li><li>Built features from comparable sales found by nearest-neighbour search and from prior sales of the same home, alongside schools, parks and economic series.</li><li>Every estimate ships with uncertainty bounds and the comparable homes behind it, so the app can show its reasoning.</li><li>Anchored estimates for recently sold homes to the actual sale price instead of trusting the model alone.</li><li>Training, evaluation and daily batch prediction run as container tasks on ECS Fargate. Models are versioned in S3 and promoted to production in a separate, deliberate step.</li><li>Schema changes go through migrations, and the pipeline is covered by an automated test suite and CI.</li></ul>
+        <div class="tags"><span class="tag">CatBoost</span><span class="tag">XGBoost</span><span class="tag">NGBoost</span><span class="tag">Optuna</span><span class="tag">scikit-learn</span><span class="tag">ECS Fargate</span><span class="tag">Python</span></div>
+      </article>
+      <article class="job reveal">
+        <div class="job-head"><h3 class="with-logo"><img class="org-logo pad" src="assets/element-icon.png" alt="Element Fleet Management logo" width="44" height="44" loading="lazy">Warranty rules engine</h3><span class="when">Element Fleet Management</span></div>
+        <div class="role">Rules design · data modelling · handoff</div>
+        <p class="sum">A data-driven warranty framework that tells DigiAdvisor, Element's AI decisioning engine, whether a repair is covered, clearly not covered, or unknowable from the data on hand.</p>
+        
+        <ul><li>Built the mapping from industry repair codes to manufacturer coverage classes (bumper-to-bumper, extended, wear and consumable exclusions) and resolved the overlaps between them.</li><li>Replaced scattered hard-coded exclusions with a single exclusion master, so routine maintenance items stop raising false coverage flags.</li><li>Specified three-way behaviour: covered lines need warranty action, clearly uncovered lines fall through to the other checks, and only lines missing essential data go to targeted review.</li><li>Designed program-scoped policy tables with versioning, migration and rollback in mind, so new clients and coverage types can be added without code changes.</li><li>Delivered the handoff package to an external engineering team: normalized reference data, Python and SQL change recommendations, response contracts, offline tests and an integration guide.</li><li>Audited policy files for defects that would have produced wrong decisions, such as a distance limit of "100,000k" being read as 100 million kilometres and suspension airbags being classed as occupant airbags.</li></ul>
+        <div class="tags"><span class="tag">Rules engines</span><span class="tag">Data modelling</span><span class="tag">Python</span><span class="tag">SQL</span><span class="tag">DynamoDB</span><span class="tag">Test design</span></div>
+      </article>
+      <article class="job reveal">
+        <div class="job-head"><h3 class="with-logo"><img class="org-logo" src="assets/casa-icon.png" alt="Casa app icon" width="44" height="44" loading="lazy">Lens: point your camera at a building</h3><span class="when">Casa</span></div>
+        <div class="role">Co-designed and shipped</div>
+        <p class="sum">A camera feature that recognizes the building in front of you and tells you about it.</p>
+        
+        <ul><li>Shipped the pipeline that matches a photo and location against a table of about 177,000 buildings.</li><li>Generates a short story for each building with an LLM and web search, cached per building so each one is paid for once.</li><li>Built a prompt iteration loop, and moved between model providers when quality and cost called for it.</li><li>Added a one-time notice that tells people plainly what the feature shares.</li></ul>
+        <div class="tags"><span class="tag">LLM APIs</span><span class="tag">Prompt design</span><span class="tag">Caching</span><span class="tag">Geospatial lookup</span><span class="tag">React Native</span></div>
+      </article>
+      <article class="job reveal">
+        <div class="job-head"><h3 class="with-logo"><img class="org-logo pad" src="assets/element-icon.png" alt="Element Fleet Management logo" width="44" height="44" loading="lazy">Browser extension for maintenance agents</h3><span class="when">Element Fleet Management</span></div>
+        <div class="role">Built and maintained independently</div>
+        <p class="sum">A Chrome extension I built on my own that puts policy checks, warranty warnings and one-click access to DigiAdvisor, Element's AI decisioning engine, inside the web tool agents already use. Piloted with operational users.</p>
+        
+        <ul><li>Wrote it in JavaScript on Chrome Manifest V3: content scripts, a background service worker, tab and window management, storage, messaging and conditional script injection.</li><li>Detects repair-order state inside a single-page app with a constantly changing DOM, with per-order de-duplication so an agent is never shown the same prompt twice.</li><li>Surfaces the vehicle's client policy notes in the agent's workflow, and moves out of the way when the agent reaches supplier selection.</li><li>Added a powertrain warranty safeguard that fires on in-service age and odometer thresholds, addressing a known missed-warranty scenario.</li><li>Iterated the interface with agents: a single collapsed button, repositioning away from critical controls, and auto-hide at the right step.</li><li>Prepared the architecture and information-security overview for enterprise distribution, and shipped a hardened build with narrowed permissions and unnecessary telemetry removed.</li></ul>
+        <div class="tags"><span class="tag">JavaScript</span><span class="tag">Chrome Manifest V3</span><span class="tag">Service workers</span><span class="tag">DOM automation</span><span class="tag">HTML/CSS</span><span class="tag">Git</span></div>
+      </article>
+      <article class="job reveal">
+        <div class="job-head"><h3 class="with-logo"><img class="org-logo pad" src="assets/element-icon.png" alt="Element Fleet Management logo" width="44" height="44" loading="lazy">AI voice-agent business case</h3><span class="when">Element Fleet Management</span></div>
+        <div class="role">Vendor evaluation · financial model</div>
+        <p class="sum">Should the contact centre pilot conversational AI for accident intake and customer care, and with which vendor?</p>
+        
+        <ul><li>Mapped the two call workflows end to end, including routing, data capture, system integration and hand-off to a human.</li><li>Compared enterprise vendors on capability, maturity, implementation fit, risk and return.</li><li>Modelled a six-month pilot of about $87,000 and found it breaks even at roughly 9% automation for accident intake and 17% for customer care, under the documented assumptions.</li><li>Produced the decision materials for leadership, procurement, IT architecture and information security.</li></ul>
+        <div class="tags"><span class="tag">Vendor evaluation</span><span class="tag">Financial modelling</span><span class="tag">Process mapping</span><span class="tag">AI strategy</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <div class="reveal">
+      <div class="kicker">Skills</div>
+      <h2>Skills for ai engineering</h2>
+    </div>
+    <div class="skill-groups">
+      <div class="skill-group reveal"><h3>LLMs and agents</h3><div class="tags"><span class="tag">Claude and OpenAI APIs</span><span class="tag">AWS Bedrock</span><span class="tag">Tool use and agents</span><span class="tag">MCP</span><span class="tag">Prompt design</span><span class="tag">Multi-agent orchestration</span><span class="tag">RAG and vector search</span><span class="tag">LangChain / LangGraph</span></div></div>
+      <div class="skill-group reveal"><h3>Trust and evaluation</h3><div class="tags"><span class="tag">Human-in-the-loop design</span><span class="tag">LLM evaluation</span><span class="tag">Confidence calibration</span><span class="tag">Rules and guardrails</span><span class="tag">Explainability</span><span class="tag">Fine-tuning</span></div></div>
+      <div class="skill-group reveal"><h3>Machine learning</h3><div class="tags"><span class="tag">CatBoost, XGBoost, NGBoost</span><span class="tag">scikit-learn</span><span class="tag">Optuna tuning</span><span class="tag">Uncertainty estimation</span><span class="tag">Feature engineering</span><span class="tag">PyTorch</span><span class="tag">TensorFlow</span><span class="tag">Hugging Face</span></div></div>
+      <div class="skill-group reveal"><h3>Engineering</h3><div class="tags"><span class="tag">Python</span><span class="tag">TypeScript</span><span class="tag">SQL</span><span class="tag">AWS Lambda</span><span class="tag">Caching and cost control</span><span class="tag">Embeddings</span></div></div>
+      </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap reveal">
+    <div class="kicker">Contact</div>
+    <h2>Let's build something</h2>
+    <p class="sub">Graduating April 2027 and open to ai engineering roles. My inbox is open.</p>
+    <div class="ctas">
+      <a class="btn primary" href="mailto:yushu.wang@mail.utoronto.ca">Email me</a>
+      <a class="btn" href="https://www.linkedin.com/in/stevenyushuwang" target="_blank" rel="noopener">LinkedIn ↗</a>
+      <a class="btn" href="https://github.com/Xizerx" target="_blank" rel="noopener">GitHub ↗</a>
+    </div>
+  </div>
+</section>
+
+<footer>© <span id="yr"></span> Yushu Wang · built by hand, no frameworks · press <kbd>`</kbd></footer>
+
+<div class="term-wrap" id="termWrap" aria-hidden="true">
+  <div class="term" role="dialog" aria-label="Terminal">
+    <div class="term-bar"><i style="background:#ff5f57"></i><i style="background:#febc2e"></i><i style="background:#28c840"></i><span>guest@yushu.wang: ~</span></div>
+    <div class="term-body" id="termBody"></div>
+    <div class="term-line"><span class="p">❯</span><input id="termIn" autocomplete="off" spellcheck="false" aria-label="Terminal input"></div>
+  </div>
+</div>
+<canvas id="confetti" aria-hidden="true"></canvas>
+
+<script src="assets/site.js"></script>
+</body>
+</html>

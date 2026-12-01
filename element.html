@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en" data-logo="cube" data-bg="grid" data-design="clean">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yushu Wang · Element Fleet Management</title>
+<meta name="description" content="Yushu Wang's work at Element Fleet Management: Engineering Analyst, PEY Co-op, May 2025 – May 2026.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Yushu Wang · Element Fleet Management">
+<meta property="og:description" content="Yushu Wang's work at Element Fleet Management: Engineering Analyst, PEY Co-op, May 2025 – May 2026.">
+<meta name="twitter:card" content="summary">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="icon" type="image/svg+xml" href="assets/logos/cube.svg">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/designs.css">
+<script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t;else if(matchMedia("(prefers-color-scheme: light)").matches)document.documentElement.dataset.theme="light"}catch(e){}</script>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="logo" href="index.html" aria-label="Yushu Wang, home"><i class="lg lg-cube"><svg class="lsvg" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 5L40.5 14.5L24 24L7.5 14.5Z" fill="var(--accent)" stroke="var(--accent)" stroke-width="3.4"/><path d="M24 5L40.5 14.5V33.5L24 43L7.5 33.5V14.5Z" stroke="currentColor" stroke-width="3.4"/><path d="M7.5 14.5L24 24L40.5 14.5M24 24V43" stroke="currentColor" stroke-width="3.4"/></svg><em>Yushu Wang</em><i class="cr">/ element</i></i></a>
+    <div class="nav-links">
+      <a href="index.html#roles">Roles</a>
+      <a href="index.html#experience">Experience</a>
+      <a href="index.html#education">Education</a>
+      <a href="#contact">Contact</a>
+      <button class="icon-btn" id="termBtn" title="Open terminal (`)" aria-label="Open terminal">&gt;_</button>
+      <button class="icon-btn" id="themeBtn" title="Toggle theme" aria-label="Toggle theme">◐</button>
+    </div>
+  </div>
+</nav>
+
+<header class="hero role-hero" id="top">
+  <div class="bgfx" aria-hidden="true"><div class="fx-grid"></div><div class="fx-dots"></div><div class="fx-shapes"><i class="s1"></i><i class="s2"></i><i class="s3"></i><i class="s4"></i><i class="s5"></i><i class="s6"></i></div><div class="fx-marquee"><span>Software ✦ AI ✦ Mobile ✦ Cloud ✦ Software ✦ AI ✦ Mobile ✦ Cloud ✦ Software ✦ AI ✦ Mobile ✦ Cloud ✦ Software ✦ AI ✦ Mobile ✦ Cloud ✦ </span><span>Agents ✦ LLMs ✦ Data ✦ Ships ✦ Agents ✦ LLMs ✦ Data ✦ Ships ✦ Agents ✦ LLMs ✦ Data ✦ Ships ✦ Agents ✦ LLMs ✦ Data ✦ Ships ✦ </span><span>Software ✦ AI ✦ Mobile ✦ Cloud ✦ Software ✦ AI ✦ Mobile ✦ Cloud ✦ Software ✦ AI ✦ Mobile ✦ Cloud ✦ Software ✦ AI ✦ Mobile ✦ Cloud ✦ </span></div></div>
+  <div class="wrap">
+    <div class="eyebrow">Work experience · Engineering Analyst, PEY Co-op · May 2025 – May 2026</div>
+    <h1 class="with-logo"><img class="org-logo pad" src="assets/element-icon.png" alt="Element Fleet Management logo" width="44" height="44" loading="lazy">Element Fleet Management</h1>
+    <p class="lede">Element is one of the world's largest fleet managers. I joined on a PEY Co-op placement and worked on DigiAdvisor, its AI decisioning engine for fleet maintenance, and on the data and process work around it. Everything I did there is below, grouped by theme.</p>
+    <div class="rolebar"><a href="#g0">AI and software</a><a href="#g1">Data and analytics</a><a href="#g2">Process and operations</a></div>
+    <div class="ctas"><a class="btn" href="index.html#experience">← Home</a></div>
+  </div>
+</header>
+
+<section id="g0">
+  <div class="wrap">
+    <div class="reveal">
+      <div class="kicker">Element · 1 of 3</div>
+      <h2>AI and software</h2>
+    </div>
+    <div class="jobs">
+      <article class="job reveal">
+        <div class="job-head"><h3 class="with-logo"><img class="org-logo pad" src="assets/element-icon.png" alt="Element Fleet Management logo" width="44" height="44" loading="lazy">DigiAdvisor: AI decisioning engine for fleet repair orders</h3><span class="when">Element Fleet Management</span></div>
+        <div class="role">Design · code · testing · deployment</div>
+        <p class="sum">DigiAdvisor is Element's AI decisioning engine for fleet maintenance, announced publicly and discussed on the company's earnings calls. It is a multi-agent, human-in-the-loop platform that recommends approve, negotiate, reject or review for every line of a repair order, checking warranty, pricing, client policy, diagnostics and repair history.</p>
+        
+        <ul><li>Helped define the first release as human-in-the-loop: per-line recommendations with structured explanations, confidence and agent override, while the existing system kept final approval authority.</li><li>Contributed to the codebase itself: wrote application code and unit tests, and helped take changes through deployment.</li><li>Audited the full decision path, from intake and routing through independent checker agents, supervisor aggregation and deterministic overrides, and found failure modes that pushed whole repair orders into manual review or rejection because of a single line.</li><li>Wrote the precedence rules that corrected the design: decide each eligible line on its own, reserve review for missing mandatory evidence, and never overwrite valid reasoning with an unrelated exception.</li><li>Reviewed how confidence scores were assigned, separated evidence completeness from predictive accuracy, and specified calibration against real agent agree and disagree decisions before any confidence-triggered automation.</li><li>Turned findings into issue reports, decision-path diagrams, acceptance criteria and implementation guidance for the external engineering team, and supported testing across three phases.</li></ul>
+        <div class="tags"><span class="tag">Multi-agent systems</span><span class="tag">Human-in-the-loop</span><span class="tag">AWS Bedrock</span><span class="tag">Python</span><span class="tag">SQL</span><span class="tag">Unit testing</span><span class="tag">Deployment</span><span class="tag">UAT</span></div><div class="plinks"><a href="https://www.elementfleet.com/about/news/element-advances-intelligent-mobility-with-digiadvisor-a-new-ai-powered-decisioning-tool?es_id=0d26f662a8" target="_blank" rel="noopener">Element's announcement ↗</a></div>
+      </article>
+      <article class="job reveal">
+        <div class="job-head"><h3 class="with-logo"><img class="org-logo pad" src="assets/element-icon.png" alt="Element Fleet Management logo" width="44" height="44" loading="lazy">Warranty rules engine</h3><span class="when">Element Fleet Management</span></div>
+        <div class="role">Rules design · data modelling · handoff</div>
+        <p class="sum">A data-driven warranty framework that tells DigiAdvisor, Element's AI decisioning engine, whether a repair is covered, clearly not covered, or unknowable from the data on hand.</p>
+        
+        <ul><li>Built the mapping from industry repair codes to manufacturer coverage classes (bumper-to-bumper, extended, wear and consumable exclusions) and resolved the overlaps between them.</li><li>Replaced scattered hard-coded exclusions with a single exclusion master, so routine maintenance items stop raising false coverage flags.</li><li>Specified three-way behaviour: covered lines need warranty action, clearly uncovered lines fall through to the other checks, and only lines missing essential data go to targeted review.</li><li>Designed program-scoped policy tables with versioning, migration and rollback in mind, so new clients and coverage types can be added without code changes.</li><li>Delivered the handoff package to an external engineering team: normalized reference data, Python and SQL change recommendations, response contracts, offline tests and an integration guide.</li><li>Audited policy files for defects that would have produced wrong decisions, such as a distance limit of "100,000k" being read as 100 million kilometres and suspension airbags being classed as occupant airbags.</li></ul>
+        <div class="tags"><span class="tag">Rules engines</span><span class="tag">Data modelling</span><span class="tag">Python</span><span class="tag">SQL</span><span class="tag">DynamoDB</span><span class="tag">Test design</span></div>
+      </article>
+      <article class="job reveal">
+        <div class="job-head"><h3 class="with-logo"><img class="org-logo pad" src="assets/element-icon.png" alt="Element Fleet Management logo" width="44" height="44" loading="lazy">Browser extension for maintenance agents</h3><span class="when">Element Fleet Management</span></div>
+        <div class="role">Built and maintained independently</div>
+        <p class="sum">A Chrome extension I built on my own that puts policy checks, warranty warnings and one-click access to DigiAdvisor, Element's AI decisioning engine, inside the web tool agents already use. Piloted with operational users.</p>
+        
+        <ul><li>Wrote it in JavaScript on Chrome Manifest V3: content scripts, a background service worker, tab and window management, storage, messaging and conditional script injection.</li><li>Detects repair-order state inside a single-page app with a constantly changing DOM, with per-order de-duplication so an agent is never shown the same prompt twice.</li><li>Surfaces the vehicle's client policy notes in the agent's workflow, and moves out of the way when the agent reaches supplier selection.</li><li>Added a powertrain warranty safeguard that fires on in-service age and odometer thresholds, addressing a known missed-warranty scenario.</li><li>Iterated the interface with agents: a single collapsed button, repositioning away from critical controls, and auto-hide at the right step.</li><li>Prepared the architecture and information-security overview for enterprise distribution, and shipped a hardened build with narrowed permissions and unnecessary telemetry removed.</li></ul>
+        <div class="tags"><span class="tag">JavaScript</span><span class="tag">Chrome Manifest V3</span><span class="tag">Service workers</span><span class="tag">DOM automation</span><span class="tag">HTML/CSS</span><span class="tag">Git</span></div>
+      </article>
+      <article class="job reveal">
+        <div class="job-head"><h3 class="with-logo"><img class="org-logo pad" src="assets/element-icon.png" alt="Element Fleet Management logo" width="44" height="44" loading="lazy">Agent workflow redesign for DigiAdvisor</h3><span class="when">Element Fleet Management</span></div>
+        <div class="role">Discovery · requirements</div>
+        <p class="sum">DigiAdvisor is Element's AI decisioning engine. Its recommendations were right more often than they were usable. Agents were scrolling past panels of passed checks to find the one thing they had to act on.</p>
+        
+        <ul><li>Interviewed five maintenance agents and testers and consolidated what kept coming up: excessive scrolling, redundant warnings and overcomplicated pricing panels.</li><li>Set an exception-first rule: if a check passes and needs no action, show nothing prominent. Only warnings, discrepancies and things the agent must act on earn space.</li><li>Redesigned how warranty, pricing, policy, supplier compliance and maintenance history are presented, with a one-line top reason and the evidence available on demand.</li><li>Wrote testable acceptance criteria for the external developers and for user testing.</li></ul>
+        <div class="tags"><span class="tag">User research</span><span class="tag">Process mapping</span><span class="tag">Requirements</span><span class="tag">Workflow design</span><span class="tag">UAT</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+<section id="g1">
+  <div class="wrap">
+    <div class="reveal">
+      <div class="kicker">Element · 2 of 3</div>
+      <h2>Data and analytics</h2>
+    </div>
+    <div class="jobs">
+      <article class="job reveal">
+        <div class="job-head"><h3 class="with-logo"><img class="org-logo pad" src="assets/element-icon.png" alt="Element Fleet Management logo" width="44" height="44" loading="lazy">Pricing benchmark platform in Snowflake</h3><span class="when">Element Fleet Management</span></div>
+        <div class="role">Built · prototype marts and exports</div>
+        <p class="sum">Reference prices for parts and labour across roughly 95 million repair-order lines, despite inconsistent supplier billing and sparse vehicle and service combinations.</p>
+        
+        <ul><li>Standardized the analytical base by joining repair transactions to vehicle and supplier attributes and normalizing model families, so equivalent vehicles are not split into tiny groups.</li><li>Screened labour observations with financial consistency checks, including that hours times rate agrees with the billed amount within the larger of $5 or 5%.</li><li>Built hierarchical fallback benchmarks that move from specific to broader groups when a cell has fewer than 30 observations, over 12 and 24 month windows.</li><li>Summarized each group with the median and the 25th to 95th percentiles, giving both a central price and escalation thresholds.</li><li>Classified suppliers as bundled, clocked or mixed billers from the share of one-hour labour lines, separating real hourly billing from flat fees dressed up as hours.</li><li>Added reproducibility checks for join fan-out, source freshness and rerun stability, and fixed a ceiling calculation that would have ratcheted thresholds upward on every refresh.</li></ul>
+        <div class="tags"><span class="tag">Snowflake</span><span class="tag">SQL</span><span class="tag">Window functions</span><span class="tag">Percentiles</span><span class="tag">Data quality</span><span class="tag">Python</span></div>
+      </article>
+      <article class="job reveal">
+        <div class="job-head"><h3 class="with-logo"><img class="org-logo pad" src="assets/element-icon.png" alt="Element Fleet Management logo" width="44" height="44" loading="lazy">Parts-price tolerance simulation</h3><span class="when">Element Fleet Management</span></div>
+        <div class="role">Analysis and recommendation</div>
+        <p class="sum">How far can a submitted parts price sit above its benchmark before a human should look at it? One flat tolerance is wrong for both a cheap consumable and an expensive component.</p>
+        
+        <ul><li>Rebuilt the parts benchmark independently from transaction history: 5.49 million cleaned lines after an explicit exclusion and de-duplication process.</li><li>Verified what the price field actually meant before using it: unit price times quantity matched the authorized cost on 6.9 million tested lines.</li><li>Tested sensitivity to outliers across about 32,000 groups. Trimming extremes left the median unchanged but moved the mean by more than 1% in about 58% of groups, which is the evidence for a median-based design.</li><li>Simulated tiered tolerance schedules, from 40% on parts under $25 down to 5% on parts over $2,500.</li><li>On 3.76 million eligible historical lines, the recommended schedule raised modelled price eligibility from 56.0% to 76.6%, a gain of 20.7 percentage points.</li><li>Reported it as what it is: an in-sample historical simulation, not a measured production result.</li></ul>
+        <div class="tags"><span class="tag">Snowflake</span><span class="tag">SQL</span><span class="tag">Python</span><span class="tag">pandas</span><span class="tag">Robust statistics</span><span class="tag">Policy simulation</span></div>
+      </article>
+      <article class="job reveal">
+        <div class="job-head"><h3 class="with-logo"><img class="org-logo pad" src="assets/element-icon.png" alt="Element Fleet Management logo" width="44" height="44" loading="lazy">Auto-approval limit optimization</h3><span class="when">Element Fleet Management</span></div>
+        <div class="role">Analysis · configuration audit</div>
+        <p class="sum">Low, outdated approval limits were sending small repairs to manual review. Which limits should rise, and what is the cheapest way to change them?</p>
+        
+        <ul><li>Supported the program that raised the low-dollar maintenance approval threshold from $125 to $200, weighing client exceptions and risk controls.</li><li>Inspected about 604,000 pricing configuration rows to separate explicit limits, inherited defaults, client exceptions and ambiguous settings.</li><li>Simulated limits based on 80th and 85th percentile historical prices, with caps on how far any limit could move.</li><li>Found that 20 changes to shared defaults captured about 99% of the modelled benefit of roughly 169,000 individual overrides.</li><li>Surfaced configuration defects along the way, including 77 duplicate keys with conflicting values.</li><li>Checked the other gates that could still block automation, such as always-escalate policies and zero-dollar limits, so the estimate was not overstated.</li></ul>
+        <div class="tags"><span class="tag">Snowflake</span><span class="tag">SQL</span><span class="tag">Percentile analysis</span><span class="tag">Sensitivity analysis</span><span class="tag">Process improvement</span></div>
+      </article>
+      <article class="job reveal">
+        <div class="job-head"><h3 class="with-logo"><img class="org-logo pad" src="assets/element-icon.png" alt="Element Fleet Management logo" width="44" height="44" loading="lazy">Warranty analytics and test data</h3><span class="when">Element Fleet Management</span></div>
+        <div class="role">Validation framework</div>
+        <p class="sum">Does repair history actually support the warranty windows a rules engine relies on? I built the analysis, and found the label it depended on could not be trusted.</p>
+        
+        <ul><li>Developed warranty analysis extracts over 88.8 million repair lines, matching each repair to policy windows by age and mileage, with kilometres converted and invalid readings kept out.</li><li>Found the key defect: of about 69.4 million lines flagged by the proposed warranty signal, nearly all qualified on a zero-invoice rule and only about 0.25% carried an explicit warranty code.</li><li>Stopped the downstream policy comparison until the label is fixed, instead of reporting conclusions built on it.</li><li>Designed a balanced 300-order test set for the engine, with 13,378 repair lines, 94,000 rows of history and a 165-row data dictionary.</li></ul>
+        <div class="tags"><span class="tag">Snowflake</span><span class="tag">SQL</span><span class="tag">Cohort analysis</span><span class="tag">Label validation</span><span class="tag">Test data design</span></div>
+      </article>
+      <article class="job reveal">
+        <div class="job-head"><h3 class="with-logo"><img class="org-logo pad" src="assets/element-icon.png" alt="Element Fleet Management logo" width="44" height="44" loading="lazy">Maintenance cost-per-mile curves</h3><span class="when">Element Fleet Management</span></div>
+        <div class="role">Client deliverable</div>
+        <p class="sum">An empirical view of maintenance cost by mileage for a popular pickup model, to support fleet budgeting and replacement timing.</p>
+        
+        <ul><li>Worked from a source population of about 423,000 vehicles and service costs across more than 3,000 repair codes.</li><li>Rebuilt line cost from labour plus parts, and validated it against order totals before trusting it.</li><li>Counted a vehicle in a mileage band only once it had reached the top of that band, so young vehicles do not flatter the numbers.</li><li>Stated the limit plainly: vehicles still running at high mileage may differ from those retired early.</li></ul>
+        <div class="tags"><span class="tag">Snowflake</span><span class="tag">SQL</span><span class="tag">Python</span><span class="tag">Exposure controls</span><span class="tag">Excel</span></div>
+      </article>
+      <article class="job reveal">
+        <div class="job-head"><h3 class="with-logo"><img class="org-logo pad" src="assets/element-icon.png" alt="Element Fleet Management logo" width="44" height="44" loading="lazy">Savings reconciliation</h3><span class="when">Element Fleet Management</span></div>
+        <div class="role">Investigation</div>
+        <p class="sum">Two savings reports disagreed. I traced why.</p>
+        
+        <ul><li>Authored the Snowflake SQL used to compare internal savings calculations against a third-party report.</li><li>Separated the causes: a client included in one scope and not the other, stale source tables, and timing effects that were being counted in one direction only.</li><li>Checked the popular explanation, a training event, and showed the trend began before it.</li></ul>
+        <div class="tags"><span class="tag">Snowflake</span><span class="tag">SQL</span><span class="tag">Reconciliation</span><span class="tag">Root-cause analysis</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+<section id="g2">
+  <div class="wrap">
+    <div class="reveal">
+      <div class="kicker">Element · 3 of 3</div>
+      <h2>Process and operations</h2>
+    </div>
+    <div class="jobs">
+      <article class="job reveal">
+        <div class="job-head"><h3 class="with-logo"><img class="org-logo pad" src="assets/element-icon.png" alt="Element Fleet Management logo" width="44" height="44" loading="lazy">Fleet downtime study for a major Canadian telecom client</h3><span class="when">Element Fleet Management</span></div>
+        <div class="role">Analysis · client reporting</div>
+        <p class="sum">How long are vehicles off the road, is proactive follow-up with repair shops happening, and how does the client compare with the market?</p>
+        
+        <ul><li>Analyzed 8,733 repair orders from 2025 in Python, including 2,950 with recorded outreach activity, and broke the outreach down by number of calls.</li><li>Benchmarked the client's average downtime against Canada-wide figures, adjusted by vehicle type. The client improved about 4.2% year over year against 1.9% for the benchmark.</li><li>Kept the claim descriptive: the data shows the improvement, not that follow-up calls caused it.</li><li>Turned the findings into a staged follow-up procedure: contact within 24 to 48 hours of the expected completion time, and escalate after three failed attempts.</li><li>Built the management slides, audit workbooks and a downtime return-on-investment model.</li></ul>
+        <div class="tags"><span class="tag">Python</span><span class="tag">Cohort analysis</span><span class="tag">Benchmarking</span><span class="tag">SOP design</span><span class="tag">Executive reporting</span></div>
+      </article>
+      <article class="job reveal">
+        <div class="job-head"><h3 class="with-logo"><img class="org-logo pad" src="assets/element-icon.png" alt="Element Fleet Management logo" width="44" height="44" loading="lazy">Process maps and standard procedures</h3><span class="when">Element Fleet Management</span></div>
+        <div class="role">Process design</div>
+        <p class="sum">Mapping how maintenance and contact-centre work actually flows, then writing down how it should.</p>
+        
+        <ul><li>Mapped end-to-end agent processes, including queue routing, client policies, manual overrides, supplier contact and escalation points.</li><li>Defined the downtime follow-up procedure: contact within 24 to 48 hours of the expected completion time, a staged call process, and escalation after three failed attempts.</li><li>Turned the gaps into measurable follow-up, call-cadence and escalation tasks.</li><li>Set up a Smartsheet escalation workflow for collision billing exceptions, with ownership, routing, notifications and status tracking.</li></ul>
+        <div class="tags"><span class="tag">Process mapping</span><span class="tag">SOP design</span><span class="tag">Smartsheet</span><span class="tag">KPI design</span><span class="tag">Escalation design</span></div>
+      </article>
+      <article class="job reveal">
+        <div class="job-head"><h3 class="with-logo"><img class="org-logo pad" src="assets/element-icon.png" alt="Element Fleet Management logo" width="44" height="44" loading="lazy">AI voice-agent business case</h3><span class="when">Element Fleet Management</span></div>
+        <div class="role">Vendor evaluation · financial model</div>
+        <p class="sum">Should the contact centre pilot conversational AI for accident intake and customer care, and with which vendor?</p>
+        
+        <ul><li>Mapped the two call workflows end to end, including routing, data capture, system integration and hand-off to a human.</li><li>Compared enterprise vendors on capability, maturity, implementation fit, risk and return.</li><li>Modelled a six-month pilot of about $87,000 and found it breaks even at roughly 9% automation for accident intake and 17% for customer care, under the documented assumptions.</li><li>Produced the decision materials for leadership, procurement, IT architecture and information security.</li></ul>
+        <div class="tags"><span class="tag">Vendor evaluation</span><span class="tag">Financial modelling</span><span class="tag">Process mapping</span><span class="tag">AI strategy</span></div>
+      </article>
+      <article class="job reveal">
+        <div class="job-head"><h3 class="with-logo"><img class="org-logo pad" src="assets/element-icon.png" alt="Element Fleet Management logo" width="44" height="44" loading="lazy">Collision receivables recovery</h3><span class="when">Element Fleet Management</span></div>
+        <div class="role">Process design · team result</div>
+        <p class="sum">Collision billing had transactions with no identifiable vehicle, ageing receivables and write-off exceptions, with no clear owner for each case.</p>
+        
+        <ul><li>Reconciled the records and grouped them by root cause.</li><li>Built a centralized escalation workflow in Smartsheet with case ownership, routing, notifications and status tracking.</li><li>Contributed to a team effort that recovered about $112,000, or 88.7%, of one tracked at-risk cohort.</li></ul>
+        <div class="tags"><span class="tag">Smartsheet</span><span class="tag">Data reconciliation</span><span class="tag">Workflow automation</span><span class="tag">Finance operations</span></div>
+      </article>
+      <article class="job reveal">
+        <div class="job-head"><h3 class="with-logo"><img class="org-logo pad" src="assets/element-icon.png" alt="Element Fleet Management logo" width="44" height="44" loading="lazy">Collision repair network optimization</h3><span class="when">Element Fleet Management</span></div>
+        <div class="role">Concept and business case</div>
+        <p class="sum">Which collision shops could be swapped for nearby partners on better commercial terms, without hurting coverage?</p>
+        
+        <ul><li>Defined a map-based analysis that pairs lower-rebate shops with feasible higher-rebate alternatives inside a travel radius.</li><li>Framed the optimization constraints: proximity, service availability, capacity, driver demand density and coverage.</li><li>Supported a business case targeting $2 million in potential incremental revenue.</li></ul>
+        <div class="tags"><span class="tag">Network optimization</span><span class="tag">Geospatial analysis</span><span class="tag">Operations research</span><span class="tag">Business case</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap reveal">
+    <div class="kicker">Contact</div>
+    <h2>Let's build something</h2>
+    <p class="sub">Graduating April 2027 and looking for software, AI, cloud, data and process roles. My inbox is open.</p>
+    <div class="ctas">
+      <a class="btn primary" href="mailto:yushu.wang@mail.utoronto.ca">Email me</a>
+      <a class="btn" href="https://www.linkedin.com/in/stevenyushuwang" target="_blank" rel="noopener">LinkedIn ↗</a>
+      <a class="btn" href="https://github.com/Xizerx" target="_blank" rel="noopener">GitHub ↗</a>
+    </div>
+  </div>
+</section>
+
+<footer>© <span id="yr"></span> Yushu Wang · built by hand, no frameworks · press <kbd>`</kbd></footer>
+
+<div class="term-wrap" id="termWrap" aria-hidden="true">
+  <div class="term" role="dialog" aria-label="Terminal">
+    <div class="term-bar"><i style="background:#ff5f57"></i><i style="background:#febc2e"></i><i style="background:#28c840"></i><span>guest@yushu.wang: ~</span></div>
+    <div class="term-body" id="termBody"></div>
+    <div class="term-line"><span class="p">❯</span><input id="termIn" autocomplete="off" spellcheck="false" aria-label="Terminal input"></div>
+  </div>
+</div>
+<canvas id="confetti" aria-hidden="true"></canvas>
+
+<script src="assets/site.js"></script>
+</body>
+</html>

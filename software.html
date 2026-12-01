@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en" data-logo="cube" data-bg="grid" data-design="clean">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yushu Wang · Software Engineering</title>
+<meta name="description" content="Yushu Wang's software engineering experience: Mobile apps, backends and internal tools that real people use every day.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Yushu Wang · Software Engineering">
+<meta property="og:description" content="Yushu Wang's software engineering experience: Mobile apps, backends and internal tools that real people use every day.">
+<meta name="twitter:card" content="summary">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="icon" type="image/svg+xml" href="assets/logos/cube.svg">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/designs.css">
+<script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t;else if(matchMedia("(prefers-color-scheme: light)").matches)document.documentElement.dataset.theme="light"}catch(e){}</script>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="logo" href="index.html" aria-label="Yushu Wang, home"><i class="lg lg-cube"><svg class="lsvg" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 5L40.5 14.5L24 24L7.5 14.5Z" fill="var(--accent)" stroke="var(--accent)" stroke-width="3.4"/><path d="M24 5L40.5 14.5V33.5L24 43L7.5 33.5V14.5Z" stroke="currentColor" stroke-width="3.4"/><path d="M7.5 14.5L24 24L40.5 14.5M24 24V43" stroke="currentColor" stroke-width="3.4"/></svg><em>Yushu Wang</em><i class="cr">/ software</i></i></a>
+    <div class="nav-links">
+      <a href="index.html#roles">Roles</a>
+      <a href="index.html#experience">Experience</a>
+      <a href="index.html#education">Education</a>
+      <a href="#contact">Contact</a>
+      <button class="icon-btn" id="termBtn" title="Open terminal (`)" aria-label="Open terminal">&gt;_</button>
+      <button class="icon-btn" id="themeBtn" title="Toggle theme" aria-label="Toggle theme">◐</button>
+    </div>
+  </div>
+</nav>
+
+<header class="hero role-hero" id="top">
+  <div class="bgfx" aria-hidden="true"><div class="fx-grid"></div><div class="fx-dots"></div><div class="fx-shapes"><i class="s1"></i><i class="s2"></i><i class="s3"></i><i class="s4"></i><i class="s5"></i><i class="s6"></i></div><div class="fx-marquee"><span>Software ✦ AI ✦ Mobile ✦ Cloud ✦ Software ✦ AI ✦ Mobile ✦ Cloud ✦ Software ✦ AI ✦ Mobile ✦ Cloud ✦ Software ✦ AI ✦ Mobile ✦ Cloud ✦ </span><span>Agents ✦ LLMs ✦ Data ✦ Ships ✦ Agents ✦ LLMs ✦ Data ✦ Ships ✦ Agents ✦ LLMs ✦ Data ✦ Ships ✦ Agents ✦ LLMs ✦ Data ✦ Ships ✦ </span><span>Software ✦ AI ✦ Mobile ✦ Cloud ✦ Software ✦ AI ✦ Mobile ✦ Cloud ✦ Software ✦ AI ✦ Mobile ✦ Cloud ✦ Software ✦ AI ✦ Mobile ✦ Cloud ✦ </span></div></div>
+  <div class="wrap">
+    <div class="rolebar"><a href="software.html" title="Software Engineering" aria-current="page">Software</a><a href="ai.html" title="AI Engineering">AI</a><a href="cloud.html" title="Cloud Engineering">Cloud</a><a href="data.html" title="Data Science &amp; Analytics">Data</a><a href="process.html" title="Process Engineering">Process</a><a href="consulting.html" title="Consulting &amp; Operations">Consulting</a></div>
+    <div class="eyebrow">// Role 01 of 06</div>
+    <h1>Software Engineering</h1>
+    <p class="lede">I build software that ships. At Casa I am one of two engineers on a live App Store app: I built its entire backend and own features through to the screen. At Element I wrote code and tests for DigiAdvisor, the company's AI decisioning engine, and built a browser extension on my own that maintenance agents used in their daily workflow.</p>
+    <div class="ctas">
+      <a class="btn primary" href="resume-swe.pdf" target="_blank" rel="noopener">Résumé (PDF) ↗</a>
+      <a class="btn" href="mailto:yushu.wang@mail.utoronto.ca">Email me</a>
+      <a class="btn" href="index.html">← Home</a>
+    </div>
+  </div>
+</header>
+
+<section id="work">
+  <div class="wrap">
+    <div class="jobs">
+      <article class="job reveal">
+        <div class="job-head"><h3 class="with-logo"><img class="org-logo" src="assets/casa-icon.png" alt="Casa app icon" width="44" height="44" loading="lazy">Real-estate app on the App Store</h3><span class="when">Casa</span></div>
+        <div class="role">One of two engineers</div>
+        <p class="sum">Casa is a San Francisco real-estate app with a video-first listing feed, agent profiles and messaging. I own features from the database to the shipped screen.</p>
+        
+        <ul><li>Authored 302 of the 537 merged pull requests, backed by a 310-file test suite and CI/CD.</li><li>Built 31 screens in React Native, Expo and TypeScript: map and list search, messaging, a short-form video feed, agent profiles and tour booking.</li><li>Run the release train: TestFlight builds, App Store submissions and review responses.</li><li>Shipped in-app subscriptions on Apple's StoreKit, push notifications, tour requests with agent confirmation, rentals search, and posts with likes and saves.</li><li>Profiled and fixed scrolling and frame-rate problems on real devices, including one traced to a third-party SDK that the simulator could not reproduce.</li><li>Built full dark mode and an accessibility pass, and tested layouts down to the smallest supported iPhone.</li><li>Added user reporting and blocking with a moderation queue, a requirement for App Store approval.</li></ul>
+        <div class="tags"><span class="tag">React Native</span><span class="tag">Expo</span><span class="tag">TypeScript</span><span class="tag">StoreKit</span><span class="tag">Push notifications</span><span class="tag">App Store</span></div><div class="plinks"><a href="https://www.getcasa.app/" target="_blank" rel="noopener">getcasa.app ↗</a></div>
+      </article>
+      <article class="job reveal">
+        <div class="job-head"><h3 class="with-logo"><img class="org-logo pad" src="assets/element-icon.png" alt="Element Fleet Management logo" width="44" height="44" loading="lazy">DigiAdvisor: AI decisioning engine for fleet repair orders</h3><span class="when">Element Fleet Management</span></div>
+        <div class="role">Design · code · testing · deployment</div>
+        <p class="sum">DigiAdvisor is Element's AI decisioning engine for fleet maintenance, announced publicly and discussed on the company's earnings calls. It is a multi-agent, human-in-the-loop platform that recommends approve, negotiate, reject or review for every line of a repair order, checking warranty, pricing, client policy, diagnostics and repair history.</p>
+        
+        <ul><li>Helped define the first release as human-in-the-loop: per-line recommendations with structured explanations, confidence and agent override, while the existing system kept final approval authority.</li><li>Contributed to the codebase itself: wrote application code and unit tests, and helped take changes through deployment.</li><li>Audited the full decision path, from intake and routing through independent checker agents, supervisor aggregation and deterministic overrides, and found failure modes that pushed whole repair orders into manual review or rejection because of a single line.</li><li>Wrote the precedence rules that corrected the design: decide each eligible line on its own, reserve review for missing mandatory evidence, and never overwrite valid reasoning with an unrelated exception.</li><li>Reviewed how confidence scores were assigned, separated evidence completeness from predictive accuracy, and specified calibration against real agent agree and disagree decisions before any confidence-triggered automation.</li><li>Turned findings into issue reports, decision-path diagrams, acceptance criteria and implementation guidance for the external engineering team, and supported testing across three phases.</li></ul>
+        <div class="tags"><span class="tag">Multi-agent systems</span><span class="tag">Human-in-the-loop</span><span class="tag">AWS Bedrock</span><span class="tag">Python</span><span class="tag">SQL</span><span class="tag">Unit testing</span><span class="tag">Deployment</span><span class="tag">UAT</span></div><div class="plinks"><a href="https://www.elementfleet.com/about/news/element-advances-intelligent-mobility-with-digiadvisor-a-new-ai-powered-decisioning-tool?es_id=0d26f662a8" target="_blank" rel="noopener">Element's announcement ↗</a></div>
+      </article>
+      <article class="job reveal">
+        <div class="job-head"><h3 class="with-logo"><img class="org-logo pad" src="assets/element-icon.png" alt="Element Fleet Management logo" width="44" height="44" loading="lazy">Browser extension for maintenance agents</h3><span class="when">Element Fleet Management</span></div>
+        <div class="role">Built and maintained independently</div>
+        <p class="sum">A Chrome extension I built on my own that puts policy checks, warranty warnings and one-click access to DigiAdvisor, Element's AI decisioning engine, inside the web tool agents already use. Piloted with operational users.</p>
+        
+        <ul><li>Wrote it in JavaScript on Chrome Manifest V3: content scripts, a background service worker, tab and window management, storage, messaging and conditional script injection.</li><li>Detects repair-order state inside a single-page app with a constantly changing DOM, with per-order de-duplication so an agent is never shown the same prompt twice.</li><li>Surfaces the vehicle's client policy notes in the agent's workflow, and moves out of the way when the agent reaches supplier selection.</li><li>Added a powertrain warranty safeguard that fires on in-service age and odometer thresholds, addressing a known missed-warranty scenario.</li><li>Iterated the interface with agents: a single collapsed button, repositioning away from critical controls, and auto-hide at the right step.</li><li>Prepared the architecture and information-security overview for enterprise distribution, and shipped a hardened build with narrowed permissions and unnecessary telemetry removed.</li></ul>
+        <div class="tags"><span class="tag">JavaScript</span><span class="tag">Chrome Manifest V3</span><span class="tag">Service workers</span><span class="tag">DOM automation</span><span class="tag">HTML/CSS</span><span class="tag">Git</span></div>
+      </article>
+      <article class="job reveal">
+        <div class="job-head"><h3 class="with-logo"><img class="org-logo" src="assets/casa-icon.png" alt="Casa app icon" width="44" height="44" loading="lazy">Serverless AWS backend</h3><span class="when">Casa</span></div>
+        <div class="role">Built the entire backend</div>
+        <p class="sum">I built the entire backend for a live consumer app: every API, the database, the data pipelines and the infrastructure, all defined in code and deployed by pipeline.</p>
+        
+        <ul><li>Built the API as 17 Python Lambda functions and ECS Fargate workers behind API Gateway and CloudFront, on a 41-table PostgreSQL schema evolved through 60 migrations.</li><li>Defined the infrastructure in Terraform, and deploy through GitHub Actions on every merge.</li><li>Moved functions into private subnets behind a NAT gateway, so they reach the database and the internet without exposing either.</li><li>Put a CloudFront image pipeline in front of listing photos, resizing on demand with a Lambda function.</li><li>Wired up sign-in, transactional email through a dedicated provider, and scheduled jobs for data sync and daily precomputed rankings.</li></ul>
+        <div class="tags"><span class="tag">AWS Lambda</span><span class="tag">API Gateway</span><span class="tag">RDS PostgreSQL</span><span class="tag">Terraform</span><span class="tag">GitHub Actions</span><span class="tag">CloudFront</span><span class="tag">VPC</span></div>
+      </article>
+      <article class="job reveal">
+        <div class="job-head"><h3 class="with-logo"><img class="org-logo pad" src="assets/element-icon.png" alt="Element Fleet Management logo" width="44" height="44" loading="lazy">Warranty rules engine</h3><span class="when">Element Fleet Management</span></div>
+        <div class="role">Rules design · data modelling · handoff</div>
+        <p class="sum">A data-driven warranty framework that tells DigiAdvisor, Element's AI decisioning engine, whether a repair is covered, clearly not covered, or unknowable from the data on hand.</p>
+        
+        <ul><li>Built the mapping from industry repair codes to manufacturer coverage classes (bumper-to-bumper, extended, wear and consumable exclusions) and resolved the overlaps between them.</li><li>Replaced scattered hard-coded exclusions with a single exclusion master, so routine maintenance items stop raising false coverage flags.</li><li>Specified three-way behaviour: covered lines need warranty action, clearly uncovered lines fall through to the other checks, and only lines missing essential data go to targeted review.</li><li>Designed program-scoped policy tables with versioning, migration and rollback in mind, so new clients and coverage types can be added without code changes.</li><li>Delivered the handoff package to an external engineering team: normalized reference data, Python and SQL change recommendations, response contracts, offline tests and an integration guide.</li><li>Audited policy files for defects that would have produced wrong decisions, such as a distance limit of "100,000k" being read as 100 million kilometres and suspension airbags being classed as occupant airbags.</li></ul>
+        <div class="tags"><span class="tag">Rules engines</span><span class="tag">Data modelling</span><span class="tag">Python</span><span class="tag">SQL</span><span class="tag">DynamoDB</span><span class="tag">Test design</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <div class="reveal">
+      <div class="kicker">Skills</div>
+      <h2>Skills for software engineering</h2>
+    </div>
+    <div class="skill-groups">
+      <div class="skill-group reveal"><h3>Languages</h3><div class="tags"><span class="tag">TypeScript</span><span class="tag">JavaScript</span><span class="tag">Python</span><span class="tag">SQL</span><span class="tag">Java</span><span class="tag">HTML/CSS</span></div></div>
+      <div class="skill-group reveal"><h3>Apps and front end</h3><div class="tags"><span class="tag">React Native</span><span class="tag">Expo</span><span class="tag">React</span><span class="tag">Chrome extensions (MV3)</span><span class="tag">Accessibility</span><span class="tag">Next.js</span></div></div>
+      <div class="skill-group reveal"><h3>Back end</h3><div class="tags"><span class="tag">REST API design</span><span class="tag">PostgreSQL</span><span class="tag">AWS Lambda</span><span class="tag">Node.js</span><span class="tag">Spring Boot</span><span class="tag">GraphQL</span></div></div>
+      <div class="skill-group reveal"><h3>Engineering practice</h3><div class="tags"><span class="tag">Git and code review</span><span class="tag">CI/CD</span><span class="tag">Automated testing</span><span class="tag">Performance profiling</span><span class="tag">Docker</span><span class="tag">System design</span><span class="tag">Data structures and algorithms</span></div></div>
+      </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap reveal">
+    <div class="kicker">Contact</div>
+    <h2>Let's build something</h2>
+    <p class="sub">Graduating April 2027 and open to software engineering roles. My inbox is open.</p>
+    <div class="ctas">
+      <a class="btn primary" href="mailto:yushu.wang@mail.utoronto.ca">Email me</a>
+      <a class="btn" href="https://www.linkedin.com/in/stevenyushuwang" target="_blank" rel="noopener">LinkedIn ↗</a>
+      <a class="btn" href="https://github.com/Xizerx" target="_blank" rel="noopener">GitHub ↗</a>
+    </div>
+  </div>
+</section>
+
+<footer>© <span id="yr"></span> Yushu Wang · built by hand, no frameworks · press <kbd>`</kbd></footer>
+
+<div class="term-wrap" id="termWrap" aria-hidden="true">
+  <div class="term" role="dialog" aria-label="Terminal">
+    <div class="term-bar"><i style="background:#ff5f57"></i><i style="background:#febc2e"></i><i style="background:#28c840"></i><span>guest@yushu.wang: ~</span></div>
+    <div class="term-body" id="termBody"></div>
+    <div class="term-line"><span class="p">❯</span><input id="termIn" autocomplete="off" spellcheck="false" aria-label="Terminal input"></div>
+  </div>
+</div>
+<canvas id="confetti" aria-hidden="true"></canvas>
+
+<script src="assets/site.js"></script>
+</body>
+</html>

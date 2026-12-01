@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en" data-logo="cube" data-bg="grid" data-design="clean">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yushu Wang · Consulting &amp; Operations</title>
+<meta name="description" content="Yushu Wang's consulting &amp; operations experience: Industrial engineering applied: process, business cases and getting change adopted.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Yushu Wang · Consulting &amp; Operations">
+<meta property="og:description" content="Yushu Wang's consulting &amp; operations experience: Industrial engineering applied: process, business cases and getting change adopted.">
+<meta name="twitter:card" content="summary">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="icon" type="image/svg+xml" href="assets/logos/cube.svg">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/designs.css">
+<script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t;else if(matchMedia("(prefers-color-scheme: light)").matches)document.documentElement.dataset.theme="light"}catch(e){}</script>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="logo" href="index.html" aria-label="Yushu Wang, home"><i class="lg lg-cube"><svg class="lsvg" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 5L40.5 14.5L24 24L7.5 14.5Z" fill="var(--accent)" stroke="var(--accent)" stroke-width="3.4"/><path d="M24 5L40.5 14.5V33.5L24 43L7.5 33.5V14.5Z" stroke="currentColor" stroke-width="3.4"/><path d="M7.5 14.5L24 24L40.5 14.5M24 24V43" stroke="currentColor" stroke-width="3.4"/></svg><em>Yushu Wang</em><i class="cr">/ consulting</i></i></a>
+    <div class="nav-links">
+      <a href="index.html#roles">Roles</a>
+      <a href="index.html#experience">Experience</a>
+      <a href="index.html#education">Education</a>
+      <a href="#contact">Contact</a>
+      <button class="icon-btn" id="termBtn" title="Open terminal (`)" aria-label="Open terminal">&gt;_</button>
+      <button class="icon-btn" id="themeBtn" title="Toggle theme" aria-label="Toggle theme">◐</button>
+    </div>
+  </div>
+</nav>
+
+<header class="hero role-hero" id="top">
+  <div class="bgfx" aria-hidden="true"><div class="fx-grid"></div><div class="fx-dots"></div><div class="fx-shapes"><i class="s1"></i><i class="s2"></i><i class="s3"></i><i class="s4"></i><i class="s5"></i><i class="s6"></i></div><div class="fx-marquee"><span>Software ✦ AI ✦ Mobile ✦ Cloud ✦ Software ✦ AI ✦ Mobile ✦ Cloud ✦ Software ✦ AI ✦ Mobile ✦ Cloud ✦ Software ✦ AI ✦ Mobile ✦ Cloud ✦ </span><span>Agents ✦ LLMs ✦ Data ✦ Ships ✦ Agents ✦ LLMs ✦ Data ✦ Ships ✦ Agents ✦ LLMs ✦ Data ✦ Ships ✦ Agents ✦ LLMs ✦ Data ✦ Ships ✦ </span><span>Software ✦ AI ✦ Mobile ✦ Cloud ✦ Software ✦ AI ✦ Mobile ✦ Cloud ✦ Software ✦ AI ✦ Mobile ✦ Cloud ✦ Software ✦ AI ✦ Mobile ✦ Cloud ✦ </span></div></div>
+  <div class="wrap">
+    <div class="rolebar"><a href="software.html" title="Software Engineering">Software</a><a href="ai.html" title="AI Engineering">AI</a><a href="cloud.html" title="Cloud Engineering">Cloud</a><a href="data.html" title="Data Science &amp; Analytics">Data</a><a href="process.html" title="Process Engineering">Process</a><a href="consulting.html" title="Consulting &amp; Operations" aria-current="page">Consulting</a></div>
+    <div class="eyebrow">// Role 06 of 06</div>
+    <h1>Consulting &amp; Operations</h1>
+    <p class="lede">I am an industrial engineer who can also build the thing. At Element I worked between frontline agents, business leads, IT and outside vendors: sizing opportunities, modelling the economics, redesigning the process, and writing the requirements that engineers build from.</p>
+    <div class="ctas">
+      <a class="btn primary" href="resume-swe.pdf" target="_blank" rel="noopener">Résumé (PDF) ↗</a>
+      <a class="btn" href="mailto:yushu.wang@mail.utoronto.ca">Email me</a>
+      <a class="btn" href="index.html">← Home</a>
+    </div>
+  </div>
+</header>
+
+<section id="work">
+  <div class="wrap">
+    <div class="jobs">
+      <article class="job reveal">
+        <div class="job-head"><h3 class="with-logo"><img class="org-logo pad" src="assets/element-icon.png" alt="Element Fleet Management logo" width="44" height="44" loading="lazy">Auto-approval limit optimization</h3><span class="when">Element Fleet Management</span></div>
+        <div class="role">Analysis · configuration audit</div>
+        <p class="sum">Low, outdated approval limits were sending small repairs to manual review. Which limits should rise, and what is the cheapest way to change them?</p>
+        
+        <ul><li>Supported the program that raised the low-dollar maintenance approval threshold from $125 to $200, weighing client exceptions and risk controls.</li><li>Inspected about 604,000 pricing configuration rows to separate explicit limits, inherited defaults, client exceptions and ambiguous settings.</li><li>Simulated limits based on 80th and 85th percentile historical prices, with caps on how far any limit could move.</li><li>Found that 20 changes to shared defaults captured about 99% of the modelled benefit of roughly 169,000 individual overrides.</li><li>Surfaced configuration defects along the way, including 77 duplicate keys with conflicting values.</li><li>Checked the other gates that could still block automation, such as always-escalate policies and zero-dollar limits, so the estimate was not overstated.</li></ul>
+        <div class="tags"><span class="tag">Snowflake</span><span class="tag">SQL</span><span class="tag">Percentile analysis</span><span class="tag">Sensitivity analysis</span><span class="tag">Process improvement</span></div>
+      </article>
+      <article class="job reveal">
+        <div class="job-head"><h3 class="with-logo"><img class="org-logo pad" src="assets/element-icon.png" alt="Element Fleet Management logo" width="44" height="44" loading="lazy">Fleet downtime study for a major Canadian telecom client</h3><span class="when">Element Fleet Management</span></div>
+        <div class="role">Analysis · client reporting</div>
+        <p class="sum">How long are vehicles off the road, is proactive follow-up with repair shops happening, and how does the client compare with the market?</p>
+        
+        <ul><li>Analyzed 8,733 repair orders from 2025 in Python, including 2,950 with recorded outreach activity, and broke the outreach down by number of calls.</li><li>Benchmarked the client's average downtime against Canada-wide figures, adjusted by vehicle type. The client improved about 4.2% year over year against 1.9% for the benchmark.</li><li>Kept the claim descriptive: the data shows the improvement, not that follow-up calls caused it.</li><li>Turned the findings into a staged follow-up procedure: contact within 24 to 48 hours of the expected completion time, and escalate after three failed attempts.</li><li>Built the management slides, audit workbooks and a downtime return-on-investment model.</li></ul>
+        <div class="tags"><span class="tag">Python</span><span class="tag">Cohort analysis</span><span class="tag">Benchmarking</span><span class="tag">SOP design</span><span class="tag">Executive reporting</span></div>
+      </article>
+      <article class="job reveal">
+        <div class="job-head"><h3 class="with-logo"><img class="org-logo pad" src="assets/element-icon.png" alt="Element Fleet Management logo" width="44" height="44" loading="lazy">AI voice-agent business case</h3><span class="when">Element Fleet Management</span></div>
+        <div class="role">Vendor evaluation · financial model</div>
+        <p class="sum">Should the contact centre pilot conversational AI for accident intake and customer care, and with which vendor?</p>
+        
+        <ul><li>Mapped the two call workflows end to end, including routing, data capture, system integration and hand-off to a human.</li><li>Compared enterprise vendors on capability, maturity, implementation fit, risk and return.</li><li>Modelled a six-month pilot of about $87,000 and found it breaks even at roughly 9% automation for accident intake and 17% for customer care, under the documented assumptions.</li><li>Produced the decision materials for leadership, procurement, IT architecture and information security.</li></ul>
+        <div class="tags"><span class="tag">Vendor evaluation</span><span class="tag">Financial modelling</span><span class="tag">Process mapping</span><span class="tag">AI strategy</span></div>
+      </article>
+      <article class="job reveal">
+        <div class="job-head"><h3 class="with-logo"><img class="org-logo pad" src="assets/element-icon.png" alt="Element Fleet Management logo" width="44" height="44" loading="lazy">Collision receivables recovery</h3><span class="when">Element Fleet Management</span></div>
+        <div class="role">Process design · team result</div>
+        <p class="sum">Collision billing had transactions with no identifiable vehicle, ageing receivables and write-off exceptions, with no clear owner for each case.</p>
+        
+        <ul><li>Reconciled the records and grouped them by root cause.</li><li>Built a centralized escalation workflow in Smartsheet with case ownership, routing, notifications and status tracking.</li><li>Contributed to a team effort that recovered about $112,000, or 88.7%, of one tracked at-risk cohort.</li></ul>
+        <div class="tags"><span class="tag">Smartsheet</span><span class="tag">Data reconciliation</span><span class="tag">Workflow automation</span><span class="tag">Finance operations</span></div>
+      </article>
+      <article class="job reveal">
+        <div class="job-head"><h3 class="with-logo"><img class="org-logo pad" src="assets/element-icon.png" alt="Element Fleet Management logo" width="44" height="44" loading="lazy">Collision repair network optimization</h3><span class="when">Element Fleet Management</span></div>
+        <div class="role">Concept and business case</div>
+        <p class="sum">Which collision shops could be swapped for nearby partners on better commercial terms, without hurting coverage?</p>
+        
+        <ul><li>Defined a map-based analysis that pairs lower-rebate shops with feasible higher-rebate alternatives inside a travel radius.</li><li>Framed the optimization constraints: proximity, service availability, capacity, driver demand density and coverage.</li><li>Supported a business case targeting $2 million in potential incremental revenue.</li></ul>
+        <div class="tags"><span class="tag">Network optimization</span><span class="tag">Geospatial analysis</span><span class="tag">Operations research</span><span class="tag">Business case</span></div>
+      </article>
+      <article class="job reveal">
+        <div class="job-head"><h3 class="with-logo"><img class="org-logo pad" src="assets/element-icon.png" alt="Element Fleet Management logo" width="44" height="44" loading="lazy">DigiAdvisor: AI decisioning engine for fleet repair orders</h3><span class="when">Element Fleet Management</span></div>
+        <div class="role">Design · code · testing · deployment</div>
+        <p class="sum">DigiAdvisor is Element's AI decisioning engine for fleet maintenance, announced publicly and discussed on the company's earnings calls. It is a multi-agent, human-in-the-loop platform that recommends approve, negotiate, reject or review for every line of a repair order, checking warranty, pricing, client policy, diagnostics and repair history.</p>
+        
+        <ul><li>Helped define the first release as human-in-the-loop: per-line recommendations with structured explanations, confidence and agent override, while the existing system kept final approval authority.</li><li>Contributed to the codebase itself: wrote application code and unit tests, and helped take changes through deployment.</li><li>Audited the full decision path, from intake and routing through independent checker agents, supervisor aggregation and deterministic overrides, and found failure modes that pushed whole repair orders into manual review or rejection because of a single line.</li><li>Wrote the precedence rules that corrected the design: decide each eligible line on its own, reserve review for missing mandatory evidence, and never overwrite valid reasoning with an unrelated exception.</li><li>Reviewed how confidence scores were assigned, separated evidence completeness from predictive accuracy, and specified calibration against real agent agree and disagree decisions before any confidence-triggered automation.</li><li>Turned findings into issue reports, decision-path diagrams, acceptance criteria and implementation guidance for the external engineering team, and supported testing across three phases.</li></ul>
+        <div class="tags"><span class="tag">Multi-agent systems</span><span class="tag">Human-in-the-loop</span><span class="tag">AWS Bedrock</span><span class="tag">Python</span><span class="tag">SQL</span><span class="tag">Unit testing</span><span class="tag">Deployment</span><span class="tag">UAT</span></div><div class="plinks"><a href="https://www.elementfleet.com/about/news/element-advances-intelligent-mobility-with-digiadvisor-a-new-ai-powered-decisioning-tool?es_id=0d26f662a8" target="_blank" rel="noopener">Element's announcement ↗</a></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <div class="reveal">
+      <div class="kicker">Skills</div>
+      <h2>Skills for consulting &amp; operations</h2>
+    </div>
+    <div class="skill-groups">
+      <div class="skill-group reveal"><h3>Problem solving</h3><div class="tags"><span class="tag">Process mapping</span><span class="tag">Root-cause analysis</span><span class="tag">Business case development</span><span class="tag">Financial and break-even modelling</span><span class="tag">Benchmarking</span><span class="tag">Lean / Six Sigma</span></div></div>
+      <div class="skill-group reveal"><h3>Delivery</h3><div class="tags"><span class="tag">Requirements and acceptance criteria</span><span class="tag">UAT and defect triage</span><span class="tag">Vendor evaluation</span><span class="tag">SOP design</span><span class="tag">Agile delivery</span><span class="tag">Change management</span></div></div>
+      <div class="skill-group reveal"><h3>Communication</h3><div class="tags"><span class="tag">Executive summaries</span><span class="tag">Stakeholder interviews</span><span class="tag">Slide storytelling</span><span class="tag">Client workbooks</span><span class="tag">Workshop facilitation</span></div></div>
+      <div class="skill-group reveal"><h3>Tools</h3><div class="tags"><span class="tag">SQL</span><span class="tag">Python</span><span class="tag">Excel</span><span class="tag">Smartsheet</span><span class="tag">Visio / BPMN</span><span class="tag">Power BI</span><span class="tag">Figma</span></div></div>
+      </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap reveal">
+    <div class="kicker">Contact</div>
+    <h2>Let's build something</h2>
+    <p class="sub">Graduating April 2027 and open to consulting &amp; operations roles. My inbox is open.</p>
+    <div class="ctas">
+      <a class="btn primary" href="mailto:yushu.wang@mail.utoronto.ca">Email me</a>
+      <a class="btn" href="https://www.linkedin.com/in/stevenyushuwang" target="_blank" rel="noopener">LinkedIn ↗</a>
+      <a class="btn" href="https://github.com/Xizerx" target="_blank" rel="noopener">GitHub ↗</a>
+    </div>
+  </div>
+</section>
+
+<footer>© <span id="yr"></span> Yushu Wang · built by hand, no frameworks · press <kbd>`</kbd></footer>
+
+<div class="term-wrap" id="termWrap" aria-hidden="true">
+  <div class="term" role="dialog" aria-label="Terminal">
+    <div class="term-bar"><i style="background:#ff5f57"></i><i style="background:#febc2e"></i><i style="background:#28c840"></i><span>guest@yushu.wang: ~</span></div>
+    <div class="term-body" id="termBody"></div>
+    <div class="term-line"><span class="p">❯</span><input id="termIn" autocomplete="off" spellcheck="false" aria-label="Terminal input"></div>
+  </div>
+</div>
+<canvas id="confetti" aria-hidden="true"></canvas>
+
+<script src="assets/site.js"></script>
+</body>
+</html>
